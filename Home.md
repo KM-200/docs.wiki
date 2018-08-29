@@ -19,3 +19,4 @@ The docs claim that using 0install to the full is "easy" but that is just not tr
 
 So there is a hen & egg problem, and spouting out optimistic propaganda that all is easy and super is just counterproductive -  **now poeple just ignore 0install for a good reason.**
 
+In terms of usability, 0install is not the best either.
