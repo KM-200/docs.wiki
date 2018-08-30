@@ -10,3 +10,12 @@ apps are very rare and mostly stuff you get elsewhere way more simply, such as f
 "You can use this project with almost everything."
 
 Need we say more?
+
+***
+
+
+***
+
+so if you thought that you can get good apps which are not available on regular outlets and download sites, you are clearly mistaken. Most other sites make it much easier to run new softwarez in comparison.
+
+0install claims security reasons as to why it is so low in usability and ergonomy and it is so tedious to use and unsuccessful.
