@@ -8,3 +8,5 @@
 > The answer, for all the formats listed above, is "I don't know". With Zero Install, none of these things can happen without some extra action on your part. 
 
 For all practical purposes, the difference is next to insignificant. Who on Earth checks the sourcecode of an app not prior to install, but prior to running the app? Almost nobody checks sourcecode at any stage, so there is no difference in practice.
+
+While delaying potentially risky procedures is OK to do, one must be realistic about the reduction of risk overall. Not doing python eval()  or import ... as part of install sure is a god idea, but security effects are not stellar necessarily.
